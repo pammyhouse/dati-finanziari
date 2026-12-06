@@ -1,0 +1,60 @@
+<html><head><title>Dati Finanziari per US Dollar / Danish Krone</title></head><body>
+<h1>Dati finanziari per: US Dollar / Danish Krone (USDDKK)</h1>
+<img src='https://images.financialmodelingprep.com/symbol/USDDKK.png' alt='US Dollar / Danish Krone logo' style='width:100px;height:auto;'/>
+<p>USDDKK represents the exchange rate between the United States Dollar (USD) and the Danish Krone (DKK), quoted as the number of Danish Krone units needed to buy one US Dollar: when USDDKK rises, the dollar strengthens against the Danish Krone, and when it falls, the dollar weakens. The krone is pegged to the euro within a narrow fluctuation band under the ERM II mechanism, and Denmark's central bank, Danmarks Nationalbank, intervenes in the market and adjusts its interest rates to defend the peg. As a result, USDDKK largely mirrors the inverse movement of EURUSD instead of reflecting independent Danish economic factors, and its range is normally limited. The pair trades around the clock on the global foreign exchange market, with the most liquid hours during the overlap of the main financial centres. Its price is influenced by interest-rate differentials between the Federal Reserve and the local central bank, inflation and growth data, trade balances, capital flows, commodity prices and global risk sentiment, as well as by political and geopolitical developments. Investors, companies and traders monitor it to hedge currency exposure on international investments and trade, to assess the relative strength of the two economies and to speculate on exchange-rate movements.</p>
+<table border='1'><tr><th>Data</th><th>Apertura</th><th>Chiusura</th><th>Massimo</th><th>Minimo</th><th>Volume</th><th>Cambiamento</th></tr>
+<tr>
+<td>2025-06-26</td>
+<td>6.3403</td>
+<td>6.36</td>
+<td>6.3823</td>
+<td>6.3181</td>
+<td>284311</td>
+<td>0.0223</td>
+</tr>
+<tr>
+<td>2025-06-25</td>
+<td>6.3893</td>
+<td>6.3377</td>
+<td>6.4116</td>
+<td>6.3156</td>
+<td>301672</td>
+<td>-0.049</td>
+</tr>
+<tr>
+<td>2025-06-24</td>
+<td>6.3549</td>
+<td>6.3867</td>
+<td>6.4091</td>
+<td>6.3327</td>
+<td>266540</td>
+<td>0.0343</td>
+</tr>
+<tr>
+<td>2025-06-23</td>
+<td>6.3823</td>
+<td>6.3524</td>
+<td>6.4046</td>
+<td>6.3301</td>
+<td>318905</td>
+<td>-0.0273</td>
+</tr>
+<tr>
+<td>2025-06-20</td>
+<td>6.346</td>
+<td>6.3797</td>
+<td>6.402</td>
+<td>6.3238</td>
+<td>247893</td>
+<td>0.0363</td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>6.3746</td>
+<td>6.3435</td>
+<td>6.3969</td>
+<td>6.3213</td>
+<td>295120</td>
+<td>-0.0286</td>
+</tr>
+</table></body></html>
